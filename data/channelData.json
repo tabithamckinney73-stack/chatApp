@@ -1,0 +1,17 @@
+ [
+	{
+		"name": "welcome",
+		"icon": { "type": "react-icons", "name": " SiBuymeacoffee" },
+		"description": "Welcome"
+	},
+	{
+		"name": "news",
+		"icon": { "type": "react-icons", "name": "GrAnnounce" },
+		"description": "News"
+	},
+	{
+		"name": "math",
+		"icon": { "type": "react-icons", "name": "GrCalculator" },
+		"description": "MathBot"
+	}
+]
