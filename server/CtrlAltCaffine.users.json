@@ -1,0 +1,109 @@
+[{
+  "_id": {
+    "$oid": "698f64b6e546600d4bf01e17"
+  },
+  "firstName": "Keenan",
+  "lastName": "Gleason",
+  "email": "Keenan.Gleason@google.com",
+  "username": "Keenan_Gleason38",
+  "password": "$argon2id$v=19$m=65536,t=3,p=4$Uu8BkhZZA05dek/jKdkQzQ$UHj/0ECOguMF3oTYu6elLY2Y1IrbWEKhHIDr7bCH+G4",
+  "securityQuestion": "Name a favorite book, movie, song, or album and why it holds special meaning for you.",
+  "securityQuestionAnswer": "",
+  "avatar": "avatar(1).jpg",
+  "roles": [
+    "Moderator"
+  ],
+  "authStrategy": "local",
+  "tokens": [],
+  "__v": 9
+},
+{
+  "_id": {
+    "$oid": "698f64b7e546600d4bf01e19"
+  },
+  "firstName": "Tamara",
+  "lastName": "Quigley",
+  "email": "Tamara.Quigley@google.com",
+  "username": "Tamara_Quigley",
+  "password": "$argon2id$v=19$m=65536,t=3,p=4$Uu8BkhZZA05dek/jKdkQzQ$UHj/0ECOguMF3oTYu6elLY2Y1IrbWEKhHIDr7bCH+G4",
+  "securityQuestion": "Name a favorite book, movie, song, or album and why it holds special meaning for you.",
+  "securityQuestionAnswer": "",
+  "avatar": "avatar(2).jpg",
+  "roles": [
+    "User"
+  ],
+  "authStrategy": "local",
+  "tokens": [
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OThmNjRiN2U1NDY2MDBkNGJmMDFlMTkiLCJmaXJzdE5hbWUiOiJUYW1hcmEiLCJsYXN0TmFtZSI6IlF1aWdsZXkiLCJ1c2VybmFtZSI6IlRhbWFyYV9RdWlnbGV5IiwiaWF0IjoxNzcxMzQ3NzgyLCJleHAiOjE3NzM5Mzk3ODJ9.jaPyoctW2fFFxcymUN2jrD-C6_WMc8q6FaNfkmeZNms",
+      "_id": {
+        "$oid": "69949f468bec6d0fcf00b5df"
+      }
+    }
+  ],
+  "__v": 8
+},
+{
+  "_id": {
+    "$oid": "698f64b8e546600d4bf01e1b"
+  },
+  "firstName": "Petra",
+  "lastName": "Reinger",
+  "email": "Petra_Reinger53@google.com",
+  "username": "Petra.Reinger",
+  "password": "$argon2id$v=19$m=65536,t=3,p=4$Uu8BkhZZA05dek/jKdkQzQ$UHj/0ECOguMF3oTYu6elLY2Y1IrbWEKhHIDr7bCH+G4",
+  "securityQuestion": "Name a favorite book, movie, song, or album and why it holds special meaning for you.",
+  "securityQuestionAnswer": "",
+  "avatar": "avatar(3).jpg",
+  "roles": [
+    "User"
+  ],
+  "authStrategy": "local",
+  "tokens": [],
+  "__v": 4
+},
+{
+  "_id": {
+    "$oid": "698f64b9e546600d4bf01e1d"
+  },
+  "firstName": "Tiana",
+  "lastName": "Crona",
+  "email": "Tiana.Crona59@google.com",
+  "username": "Tiana.Crona40",
+  "password": "$argon2id$v=19$m=65536,t=3,p=4$Uu8BkhZZA05dek/jKdkQzQ$UHj/0ECOguMF3oTYu6elLY2Y1IrbWEKhHIDr7bCH+G4",
+  "securityQuestion": "Name a favorite book, movie, song, or album and why it holds special meaning for you.",
+  "securityQuestionAnswer": "",
+  "avatar": "avatar(4).jpg",
+  "roles": [
+    "Moderator"
+  ],
+  "authStrategy": "local",
+  "tokens": [
+    {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OThmNjRiOWU1NDY2MDBkNGJmMDFlMWQiLCJmaXJzdE5hbWUiOiJUaWFuYSIsImxhc3ROYW1lIjoiQ3JvbmEiLCJ1c2VybmFtZSI6IlRpYW5hLkNyb25hNDAiLCJpYXQiOjE3NzEzNDc2MTksImV4cCI6MTc3MzkzOTYxOX0.12y4p-P9D2GOl4BmbDIMbnIaN4y65aZ_J9R2dqNy1v8",
+      "_id": {
+        "$oid": "69949ea38bec6d0fcf00b225"
+      }
+    }
+  ],
+  "__v": 11
+},
+{
+  "_id": {
+    "$oid": "6994d036f21fc76f35b198db"
+  },
+  "firstName": "Math",
+  "lastName": "Bot",
+  "email": "Math_Bot36@aiWorks.org",
+  "username": "MathBot",
+  "password": "test",
+  "securityQuestion": "Name a favorite book, movie, song, or album and why it holds special meaning for you.",
+  "securityQuestionAnswer": "MathBot?",
+  "avatar": "mathBot.jpeg",
+  "roles": [
+    "ChatBot"
+  ],
+  "authStrategy": "local",
+  "tokens": [],
+  "__v": 0
+}]
